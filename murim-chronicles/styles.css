@@ -10,7 +10,8 @@ a:focus-visible { outline: 3px solid var(--link); outline-offset: 4px; }
 h1 { margin: 1.75rem 0 0.625rem; font-size: clamp(1.75rem, 5vw, 2.25rem); line-height: 1.25; }
 h2 { margin: 2rem 0 0.5rem; font-size: 1.25rem; line-height: 1.4; }
 h2 + p, h2 + ul { margin-top: 0; }
-.pending { padding: 0.75rem 1rem; border-inline-start: 4px solid #ad6713; background: #fff4d9; }
+.policy-meta { margin: 0 0 1.25rem; color: #3a4f5e; }
 ul { padding-inline-start: 1.5rem; }
+li + li { margin-top: 0.35rem; }
 table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
 th, td { border: 1px solid var(--line); padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
