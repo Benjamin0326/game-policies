@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>원 모어 호드 정책 · One More Horde Policies</title>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      if (params.get("choose") === "1") return;
+      var langs = navigator.languages && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || ""];
+      var primary = String(langs[0] || "").toLowerCase().replace(/_/g, "-").split("-")[0];
+      window.location.replace(primary === "ko" ? "ko/" : "en/");
+    })();
+  </script>
+</head>
+<body>
+  <main>
+    <nav class="page-nav" aria-label="사이트 메뉴">
+      <a href="../">게임 목록 <span lang="en">/ Games</span></a>
+    </nav>
+    <p class="eyebrow">Android · One More Horde (원 모어 호드)</p>
+    <h1>정책 및 약관 선택<br><span lang="en">Policies &amp; Terms</span></h1>
+
+    <div class="card-grid">
+      <a class="doc-card" href="ko/" hreflang="ko">
+        <strong>개인정보처리방침 (한국어)</strong>
+        <span>Privacy Policy · Korean</span>
+      </a>
+      <a class="doc-card" href="en/" lang="en" hreflang="en">
+        <strong>Privacy Policy (English)</strong>
+        <span>개인정보처리방침 · 영어</span>
+      </a>
+      <a class="doc-card" href="terms/" hreflang="ko">
+        <strong>이용약관 (한국어)</strong>
+        <span>Terms of Use · Korean</span>
+      </a>
+      <a class="doc-card" href="terms/en/" lang="en" hreflang="en">
+        <strong>Terms of Use (English)</strong>
+        <span>이용약관 · 영어</span>
+      </a>
+    </div>
+
+    <p class="policy-meta">
+      이 주소를 바로 열면 브라우저 언어가 한국어일 때는 한국어, 그 밖에는 영어 개인정보처리방침으로 이동합니다. 각 문서의 주소를 직접 열면 바뀌지 않습니다.<br>
+      <span lang="en">This address leads Korean browsers to the Korean Privacy Policy and all others to the English one. A document's own address is never redirected.</span>
+    </p>
+  </main>
+</body>
+</html>

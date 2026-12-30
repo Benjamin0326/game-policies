@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="One More Bite Privacy Policy">
+  <title>One More Bite Privacy Policy</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="alternate" hreflang="ko" href="../ko/">
+</head>
+<body>
+  <main>
+    <nav class="page-nav" aria-label="Document and language menu">
+      <a href="../?choose=1">Languages</a>
+      <a href="../ko/" lang="ko" hreflang="ko">한국어</a>
+      <a href="../terms/en/">Terms of Use</a>
+    </nav>
+
+    <p class="eyebrow">Android · One More Bite (<span lang="ko">원 모어 바이트</span>)</p>
+    <h1>One More Bite Privacy Policy</h1>
+    <p class="policy-meta">
+      <strong>Effective date:</strong> [Effective date — TBD before publication]<br>
+      <strong>Last updated:</strong> [Last updated — TBD before publication]<br>
+      <strong>Package ID:</strong> <code>com.benjamin0326.onemorebite</code> [Package ID — confirm before publication]
+    </p>
+
+    <div class="draft-banner" role="note">
+      <p><strong>Draft · Hold for publication:</strong> Some items, including the operator name, contact email, effective date, and target audience, are not yet confirmed.</p>
+    </div>
+
+    <section>
+      <h2>1. Scope</h2>
+      <p>This policy applies to <strong>One More Bite</strong>, a single-player Android game where you chase and catch 100 runaway cookies. It distinguishes between <strong>information the app processes locally on your device</strong> and <strong>information that Google, the provider of the ad and consent SDKs, may process</strong>.</p>
+    </section>
+
+    <section>
+      <h2>2. Accounts, servers, and analytics</h2>
+      <p>The game has no sign-up, login, or account system. There is no developer-operated save server or cloud sync, and no separate analytics SDK, crash-reporting SDK, or external tracker. You can play the game from start to finish without an internet connection.</p>
+    </section>
+
+    <section>
+      <h2>3. Information stored on your device (app processing)</h2>
+      <p>To continue progress, apply settings, and manage reward limits accurately, the app stores the following data solely in private app storage on your device. This data is not sent to a developer server.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Stored items</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Progress &amp; records</td>
+              <td>Best time and biggest single bite per map, achievement unlocks and cumulative counters (completed runs, special cookies caught, runs with 5+ at once), progress and tutorial completion flags</td>
+              <td>Display records, track achievements, and keep progress</td>
+            </tr>
+            <tr>
+              <td>Currency, unlocks &amp; loadout</td>
+              <td>Medal balance, owned and selected maps, upgrade levels (run speed, skill reach, miss recovery), owned and equipped skills and outfits</td>
+              <td>Preserve unlocks and player selections</td>
+            </tr>
+            <tr>
+              <td>Settings</td>
+              <td>Control mode (one hand / two hands), music and sound effects toggles, display language (system default / Korean / English)</td>
+              <td>Remember preferences</td>
+            </tr>
+            <tr>
+              <td>Rewarded-ad records</td>
+              <td>Last reward date (<code>ad_day</code>, device local date), daily count (<code>ad_count</code>, up to 5 per day), reward sequence number (<code>ad_seq</code>), transient unsaved-reward note (<code>.ad</code>)</td>
+              <td>Enforce the daily limit, prevent duplicate grants, and recover saves</td>
+            </tr>
+            <tr>
+              <td>Save recovery copies</td>
+              <td>Temporary, backup, and corrupt-archive files (<code>city_save.json.tmp</code>, <code>.bak</code>, <code>.corrupt</code>)</td>
+              <td>Protect save data if a write fails</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>These local files do not store your name, email address, phone number, account ID, or Android advertising ID. Separately, Google's ad and consent SDKs may keep your consent choices and information needed to serve ads in the app's private storage; clearing app data removes this too.</p>
+    </section>
+
+    <section>
+      <h2>4. Backup, retention, and deletion</h2>
+      <ul>
+        <li><strong>Android cloud backup:</strong> Disabled in the merged manifest via <code>android:allowBackup="false"</code>. Some device manufacturers' device-to-device transfer tools may behave differently depending on the device.</li>
+        <li><strong>Retention:</strong> Local game data stays on your device until you clear app storage or uninstall the app.</li>
+        <li><strong>Deletion:</strong> Clear the app's storage (data) in Android settings or uninstall the app to delete all local records, settings, and unlocks. We cannot remotely access or erase local saves.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Optional rewarded ads and when network communication begins</h2>
+      <p>Watching ads is strictly optional. The app only offers voluntary rewarded ads under Achievements (<strong>+1 medal</strong> on completion, up to <strong>5 times per day</strong> based on your device's local date). There are no forced ads, banner ads, or interstitial ads.</p>
+      <div class="note-box">
+        <p><strong>Important: Network communication before tapping the ad button</strong><br><strong>When the app launches</strong>—even before you tap "Watch ad for 1 medal"—the Google UMP SDK checks your consent status (<code>requestConsentInfoUpdate</code>). Once ad requests are allowed (<code>canRequestAds()</code>), the app initializes the ad SDK and preloads one rewarded ad. Therefore, network communication with Google may occur before you choose to watch an ad.</p>
+      </div>
+      <p>Ads are served through Google AdMob. Whether ads are requested, shown, or personalized depends on your region, consent choices, network connection, and ad supply. In the European Economic Area, the UK, Switzerland, some US states, and elsewhere, a consent or choice screen may appear as the applicable rules require. The game remains playable when there is a network error or no ad.</p>
+    </section>
+
+    <section>
+      <h2>6. Information that Google SDKs (third party) may process</h2>
+      <p>The game includes the Google Mobile Ads (GMA) Next-Gen SDK and the Google User Messaging Platform (UMP) SDK. The third-party provider is <strong>Google</strong>, and these SDKs may automatically collect and share the following data. The developer does not collect or store this data on its own server.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Data</th><th>What it covers</th><th>Purpose</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>IP address &amp; approximate location</td><td>The IP address used for network connections and the approximate location inferred from it (the app does not request location permissions)</td><td>Ad delivery, analytics, fraud prevention</td></tr>
+            <tr><td>App interactions</td><td>App launches, taps, ad video views, and similar interactions</td><td>Ad delivery, analytics, fraud prevention</td></tr>
+            <tr><td>Diagnostics</td><td>Crash logs, app launch time, latency, energy usage, and similar performance/error data</td><td>Ad delivery, analytics, fraud prevention</td></tr>
+            <tr><td>Device or other IDs</td><td>Android advertising ID, app set ID, and related identifiers</td><td>Ad delivery, analytics, fraud prevention</td></tr>
+            <tr><td>Consent choices</td><td>Regional consent and privacy states managed by the UMP SDK</td><td>Checking and managing consent</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Google encrypts data transmitted by the ad SDK in transit using TLS. Uninstalling the app does not erase data already processed by Google; Google manages retention and deletion under its own policies and may process data on servers outside your country.</p>
+      <p>
+        Official Google resources:
+        <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> ·
+        <a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses partner app data</a> ·
+        <a href="https://policies.google.com/technologies/retention?hl=en">Google retention periods</a> ·
+        <a href="https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure">GMA Next-Gen Play data disclosure</a>
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Android permissions</h2>
+      <p>The app's Android permissions are:</p>
+      <ul>
+        <li><strong>App-requested:</strong> <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></li>
+        <li><strong>From the ad SDK components:</strong> <code>com.google.android.gms.permission.AD_ID</code> (advertising ID), <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>, and app-internal <code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code></li>
+        <li><strong>Not requested:</strong> location, contacts, camera, microphone, or phone state</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>8. Your choices and managing consent</h2>
+      <ul>
+        <li><strong>In-game privacy menu:</strong> Where required by regional rules, open <strong>Settings &gt; Ad privacy choices</strong> to reopen the consent form and update your choices. (Opening this Privacy Policy or the Terms of Use is separate from changing consent.)</li>
+        <li><strong>Device settings:</strong> You can reset or delete your Android advertising ID or limit ad personalization in Android settings (for example, Privacy or Google &gt; Ads).</li>
+        <li><strong>Declining ads:</strong> You can keep playing the core game and earning regular achievements and medals without watching ads or granting ad consent.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>9. Target audience and minors</h2>
+      <p><strong>[Target audience &amp; legal terms — TBD before publication]</strong> The game has no field for entering a name, email address, or date of birth. If local law requires parent or legal guardian consent for your age, please obtain it before playing.</p>
+      <p>Parents or guardians may contact us about a child's data. Please do not include unnecessary personal details about a child in your message.</p>
+    </section>
+
+    <section>
+      <h2>10. Web policy hosting</h2>
+      <p>These policy pages are hosted on <strong>GitHub Pages</strong> and contain no analytics scripts or tracking cookies. GitHub may log visitor IP addresses and technical access records for operation and security; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement">GitHub Privacy Statement</a>.</p>
+    </section>
+
+    <section>
+      <h2>11. Contact, your rights, and policy updates</h2>
+      <p><strong>Operator:</strong> [Operator name — TBD before publication]<br>
+      <strong>Contact:</strong> [Contact email — TBD before publication]</p>
+      <p>You or your legal representative may email us to request access, correction, deletion, restriction of processing, or withdrawal of consent. Inquiry emails and contents are used solely to verify and respond to your request and deleted after resolution unless retention is legally required. We cannot remotely view or delete local game saves.</p>
+      <p>If features, integrated SDKs, or applicable laws change, we will update this page and its effective date, and provide in-app notice when required.</p>
+    </section>
+
+    <footer>
+      <p>One More Bite (<span lang="ko">원 모어 바이트</span>) · Draft (Hold for publication)</p>
+      <p>Documents: <a href="../ko/" lang="ko" hreflang="ko">개인정보처리방침 (KO)</a> · <a href="../terms/" lang="ko" hreflang="ko">이용약관 (KO)</a> · <a href="../terms/en/">Terms of Use (EN)</a></p>
+    </footer>
+  </main>
+</body>
+</html>

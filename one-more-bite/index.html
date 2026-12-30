@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>원 모어 바이트 정책 · One More Bite Policies</title>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      if (params.get("choose") === "1") return;
+      var langs = navigator.languages && navigator.languages.length
+        ? navigator.languages
+        : [navigator.language || ""];
+      var primary = String(langs[0] || "").toLowerCase().replace(/_/g, "-").split("-")[0];
+      var target = primary === "ko" ? "ko/" : "en/";
+      window.location.replace(target);
+    })();
+  </script>
+</head>
+<body>
+  <main>
+    <nav class="page-nav" aria-label="사이트 메뉴">
+      <a href="../">게임 목록 <span lang="en">/ Games</span></a>
+    </nav>
+    <p class="eyebrow">Android · One More Bite (<span lang="ko">원 모어 바이트</span>)</p>
+    <h1>정책 및 약관 선택<br><span lang="en">Policies &amp; Terms</span></h1>
+
+    <div class="draft-banner" role="note">
+      <p><strong>초안 · 공개 보류:</strong> 운영자 정보, 문의 이메일, 시행일, 대상 연령 등 확정 전 항목이 남아 있습니다.</p>
+      <p lang="en"><strong>Draft · Hold for publication:</strong> Some items, including operator details, contact email, effective date, and target audience, are not yet confirmed.</p>
+    </div>
+
+    <div class="card-grid">
+      <a class="doc-card" href="ko/" hreflang="ko">
+        <strong>개인정보처리방침 (한국어)</strong>
+        <span>Privacy Policy · Korean</span>
+      </a>
+      <a class="doc-card" href="en/" lang="en" hreflang="en">
+        <strong>Privacy Policy (English)</strong>
+        <span>개인정보처리방침 · 영어</span>
+      </a>
+      <a class="doc-card" href="terms/" hreflang="ko">
+        <strong>이용약관 (한국어)</strong>
+        <span>Terms of Use · Korean</span>
+      </a>
+      <a class="doc-card" href="terms/en/" lang="en" hreflang="en">
+        <strong>Terms of Use (English)</strong>
+        <span>이용약관 · 영어</span>
+      </a>
+    </div>
+
+    <p class="policy-meta">
+      기본 진입 시 브라우저 언어가 한국어(<code>ko</code>)이면 한국어 개인정보처리방침으로, 그 외에는 영어 개인정보처리방침으로 안내합니다. 각 문서의 언어 경로를 직접 열면 자동으로 전환되지 않습니다.<br>
+      <span lang="en">Opening the root address routes Korean browser languages (<code>ko</code>) to the Korean Privacy Policy and all others to English. Direct language URLs never auto-redirect.</span>
+    </p>
+
+    <footer>
+      <p>운영자: [운영자명 — 공개 전 확정] · 문의: [문의 이메일 — 공개 전 확정]</p>
+      <p>패키지명: <code>com.benjamin0326.onemorebite</code> [패키지명 — 공개 전 확인]</p>
+    </footer>
+  </main>
+</body>
+</html>
