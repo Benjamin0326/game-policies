@@ -17,7 +17,7 @@ Public policies for games by Benjamin0326 Dev.
 - Privacy Policy · [한국어](https://benjamin0326.github.io/game-policies/what-the-melon/ko/) · [English](https://benjamin0326.github.io/game-policies/what-the-melon/en/)
 - Terms of Service · [한국어](https://benjamin0326.github.io/game-policies/what-the-melon/terms/) · [English](https://benjamin0326.github.io/game-policies/what-the-melon/terms/en/)
 
-## One More Bite / 원 모어 바이트 (초안 · 공개 보류 / Draft)
+## One More Bite / 원 모어 바이트
 
 - Privacy Policy · [한국어](https://benjamin0326.github.io/game-policies/one-more-bite/ko/) · [English](https://benjamin0326.github.io/game-policies/one-more-bite/en/)
 - Terms of Use · [한국어](https://benjamin0326.github.io/game-policies/one-more-bite/terms/) · [English](https://benjamin0326.github.io/game-policies/one-more-bite/terms/en/)
